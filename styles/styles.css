@@ -141,6 +141,8 @@ footer {
 .logo{
     padding:10px;
     width:4%;
+    object-fit:contain;
+    object-position: center;
 }
 .exlogo{
     width:50%;
