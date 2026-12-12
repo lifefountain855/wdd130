@@ -169,3 +169,17 @@ footer div{
 .o70 {
     opacity: 70%;
 }
+
+.site-link {
+    text-decoration: none;
+    padding:5px 20px;
+    color:#eed;
+    background-color:#444;
+    border:1px solid #444;
+    border-radius: 4px;
+    margin-top:5px;
+}
+.site-link:hover{
+    color:#444;
+    background-color:#eed;
+}
